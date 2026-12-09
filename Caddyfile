@@ -1,0 +1,5 @@
+18-214-163-69.sslip.io {
+root * /srv
+try_files {path} /index.html
+file_server
+}
